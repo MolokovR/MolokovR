@@ -4,20 +4,20 @@
 ![Stack](https://shields.io)
 ![Status](https://shields.io)
 
-I am a **QA Engineer** specializing in **Manual Testing**, **Test Automation (Python + Playwright + Pytest)**, and **AI-Assisted Quality Assurance**. I focus on building reliable, maintainable end-to-end, API, and accessibility test suites that ensure product stability.
+I am a **QA & Test Automation Engineer** combining solid **Manual Testing** fundamentals (VK Testers) with **Python + Playwright + Pytest** automation, **SQL** data validation, and **AI-Assisted Quality Assurance**. I build reliable end-to-end, REST API, and WCAG 2.2 accessibility test suites.
 
 ---
 
 ### 🛠 QA & Automation Tech Stack
 
 #### 🔍 Manual & Exploratory QA
-* **Test Design & Documentation:** Test cases, checklists, bug reports, requirements analysis, SDLC/STLC.
-* **Web & Cross-Browser Testing:** Functional, regression, exploratory, and **WCAG 2.2 Accessibility** auditing.
-* **API & Databases:** REST API verification (status codes, payloads, JSON schemas) and **SQL** queries for data validation.
+* **Test Design & Documentation:** Test cases, checklists, bug reports, requirements analysis, SDLC/STLC, exploratory testing.
+* **Web & Cross-Browser Testing:** Functional, regression, cross-browser, and **WCAG 2.2 Accessibility** auditing.
+* **SQL & Databases:** Writing complex queries (`JOIN`, `GROUP BY`, `HAVING`, subqueries, aggregations) for backend data validation and test data preparation.
 
 #### 🤖 Test Automation (Python & Playwright)
 * **UI End-to-End Automation:** **Playwright (Python)** & **Pytest** — role-based locators, web-first assertions, custom fixtures, Page Object Model (POM), cloud grid execution.
-* **API Automation:** Testing REST APIs using **Playwright APIRequestContext** and Python `requests` / `pytest`.
+* **API Automation:** Testing REST APIs using **Playwright APIRequestContext**, Python `requests`, and `pytest` (status codes, payloads, JSON schemas).
 * **Accessibility Automation:** Automated WCAG 2.2 compliance checks (`axe-core`).
 * **CI/CD & Reporting:** Git, GitHub Actions, Allure reporting *(also experienced with TypeScript Playwright setups)*.
 
@@ -27,24 +27,31 @@ I am a **QA Engineer** specializing in **Manual Testing**, **Test Automation (Py
 
 ---
 
-### 🏆 Certifications (Backed by Hands-On Practice)
+### 🏆 Certifications & Training (Backed by Hands-On Practice)
 
-* **TestMu AI Certified Professional — AI Testing Certification** *(Credential ID: `AIT-3858H7`)*
-* **TestingBot AI Test Automation Certification** *(Credential ID: `1Yn6oExE4bNp`)*
-* **TestingBot Playwright Certification** (*Playwright: Zero to CI*)
-* **TestingBot Accessibility Testing Certification** (*WCAG 2.2 & axe-core*)
+#### 🤖 AI QA & Test Automation
+* **Test Automation University (TAU):** *Playwright & Agentic AI: Building Autonomous Test Frameworks* *(ID: `4356f085`)*
+* **Test Automation University (TAU):** *Advanced Playwright* *(ID: `3506858a`)* & *Introduction to Playwright* *(ID: `75d88376`)*
+* **TestMu AI Certified Professional:** *AI Testing Certification* *(ID: `AIT-3858H7`)*
+* **TestingBot:** *AI Test Automation Certification* *(ID: `1Yn6oExE4bNp`)*
+* **TestingBot:** *Playwright Certification (Zero to CI)* & *Accessibility Testing (WCAG 2.2)*
+
+#### 🔍 Manual QA, Python & AI Fundamentals
+* **VK Education:** *Manual Testing with VK Testers* *(16 lessons, ID: `641-573070`)*
+* **VK Education:** *Python Basics* *(Functions, Classes, Built-in Modules)*
+* **VK Education:** *Fundamentals of Artificial Intelligence* *(10 lessons, ID: `601-573070`)*
 
 ---
 
 ### 🚀 Featured QA Projects
 
-* **[Python Playwright QA & AI Portfolio](https://github.com)** *(in active development)* — Full-stack QA automation framework built with **Python, Pytest, and Playwright** covering UI (POM), REST API (`reqres.in`), WCAG 2.2 Accessibility, and CI/CD pipelines.
+* **[Python Playwright QA & AI Portfolio](https://github.com)** *(in active development)* — Full-stack QA automation framework built with **Python, Pytest, and Playwright** covering UI (POM), REST API (`reqres.in`), WCAG 2.2 Accessibility, Allure reporting, and GitHub Actions CI/CD.
 * **[TestMu AI Testing Certification](https://github.com)** — Practical test automation suite created for AI Testing certification.
 
 ---
 
 ### 📫 Connect with me
 
-Open to **Manual QA**, **QA Automation (Python)**, and **AI QA** positions:
+Open to **Manual QA**, **QA Automation (Python)**, and **AI QA** roles:
 
 * **Telegram:** [@Molokov_R](https://t.me)
