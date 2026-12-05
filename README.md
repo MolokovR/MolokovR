@@ -1,60 +1,75 @@
-# Hi there, I'm Roman Molokov! 👋
+<h1>Hi there, I'm Roman Molokov! 👋</h1>
 
-![Role](https://shields.io)
-![Stack](https://shields.io)
-![Status](https://shields.io)
+<p>
+  <img src="https://shields.io/badge/Role-QA_Engineer_%7C_Automation_%7C_AI_QA-0969DA?style=for-the-badge" alt="Role"/>
+  <img src="https://shields.io/badge/Stack-Python_%7C_Playwright_%7C_Pytest_%7C_SQL-2EA043?style=for-the-badge" alt="Stack"/>
+  <img src="https://shields.io/badge/Status-Open_to_Work-brightgreen?style=for-the-badge" alt="Status"/>
+</p>
 
-I am a **QA & Test Automation Engineer** combining solid **Manual Testing** fundamentals (VK Testers) with **Python + Playwright + Pytest** automation, **SQL** data validation, and **AI-Assisted Quality Assurance**. I build reliable end-to-end, REST API, and WCAG 2.2 accessibility test suites.
+<p>
+  I am a <b>QA &amp; Test Automation Engineer</b> combining solid <b>Manual Testing</b> fundamentals (VK Testers) with <b>Python + Playwright + Pytest</b> automation, <b>SQL</b> data validation, and <b>AI-Assisted Quality Assurance</b>. I build reliable end-to-end, REST API, and WCAG 2.2 accessibility test suites.
+</p>
 
----
+<hr/>
 
-### 🛠 QA & Automation Tech Stack
+<h3>🛠 QA &amp; Automation Tech Stack</h3>
 
-#### 🔍 Manual & Exploratory QA
-* **Test Design & Documentation:** Test cases, checklists, bug reports, requirements analysis, SDLC/STLC, exploratory testing.
-* **Web & Cross-Browser Testing:** Functional, regression, cross-browser, and **WCAG 2.2 Accessibility** auditing.
-* **SQL & Databases:** Writing complex queries (`JOIN`, `GROUP BY`, `HAVING`, subqueries, aggregations) for backend data validation and test data preparation.
+<h4>🔍 Manual &amp; Exploratory QA</h4>
+<ul>
+  <li><b>Test Design &amp; Documentation:</b> Test cases, checklists, bug reports, requirements analysis, SDLC/STLC, exploratory testing.</li>
+  <li><b>Web &amp; Cross-Browser Testing:</b> Functional, regression, cross-browser, and <b>WCAG 2.2 Accessibility</b> auditing.</li>
+  <li><b>SQL &amp; Databases:</b> Writing complex queries (<code>JOIN</code>, <code>GROUP BY</code>, <code>HAVING</code>, subqueries, aggregations) for backend data validation and test data preparation.</li>
+</ul>
 
-#### 🤖 Test Automation (Python & Playwright)
-* **UI End-to-End Automation:** **Playwright (Python)** & **Pytest** — role-based locators, web-first assertions, custom fixtures, Page Object Model (POM), cloud grid execution.
-* **API Automation:** Testing REST APIs using **Playwright APIRequestContext**, Python `requests`, and `pytest` (status codes, payloads, JSON schemas).
-* **Accessibility Automation:** Automated WCAG 2.2 compliance checks (`axe-core`).
-* **CI/CD & Reporting:** Git, GitHub Actions, Allure reporting *(also experienced with TypeScript Playwright setups)*.
+<h4>🤖 Test Automation (Python &amp; Playwright)</h4>
+<ul>
+  <li><b>UI End-to-End Automation:</b> <b>Playwright (Python)</b> &amp; <b>Pytest</b> — role-based locators, web-first assertions, custom fixtures, Page Object Model (POM), cloud grid execution.</li>
+  <li><b>API Automation:</b> Testing REST APIs using <b>Playwright APIRequestContext</b>, Python <code>requests</code>, and <code>pytest</code> (status codes, payloads, JSON schemas).</li>
+  <li><b>Accessibility Automation:</b> Automated WCAG 2.2 compliance checks (<code>axe-core</code>).</li>
+  <li><b>CI/CD &amp; Reporting:</b> Git, GitHub Actions, Allure reporting <i>(also experienced with TypeScript Playwright setups)</i>.</li>
+</ul>
 
-#### 🧠 AI QA & Agentic Workflows
-* **AI-Assisted Test Engineering:** Generating structured test suites from test plans using **AI Agents & MCP**, auditing and refactoring AI-generated test code.
-* **AI Quality Evaluation:** Validating LLM outputs, edge cases, and prompt reliability.
+<h4>🧠 AI QA &amp; Agentic Workflows</h4>
+<ul>
+  <li><b>AI-Assisted Test Engineering:</b> Generating structured test suites from test plans using <b>AI Agents &amp; MCP</b>, auditing and refactoring AI-generated test code.</li>
+  <li><b>AI Quality Evaluation:</b> Validating LLM outputs, edge cases, and prompt reliability.</li>
+</ul>
 
----
+<hr />
 
-### 🏆 Certifications & Training (Backed by Hands-On Practice)
+<h3>🏆 Certifications &amp; Training (Backed by Hands-On Practice)</h3>
 
-#### 🤖 AI QA & Test Automation
-* **Test Automation University (TAU):** [*Playwright & Agentic AI: Building Autonomous Test Frameworks*](https://applitools.com) *(ID: `4356f085`)*
-* **Test Automation University (TAU):** [*Advanced Playwright*](https://applitools.com) *(ID: `3506858a`)*
-* **Test Automation University (TAU):** [*Introduction to Playwright*](https://applitools.com) *(ID: `75d88376`)*
-* **TestMu AI Certified Professional:** [*AI Testing Certification*](https://testmuai.com) *(ID: `AIT-3858H7`)*
-* **TestingBot:** [*AI Test Automation Certification*](https://testingbot.com) *(ID: `iYn6oExE4bNp` — 95% exam)*
-* **TestingBot:** [*Playwright Certification: Zero to CI*](https://testingbot.com) *(ID: `imKqnbKaujTg` — 95% exam)*
-* **TestingBot:** [*Accessibility Testing Certification: WCAG 2.2*](https://testingbot.com) *(ID: `iyjptGSJVKdf` — 100% exam)*
+<h4>🤖 AI QA &amp; Test Automation</h4>
+<ul>
+  <li><b>Test Automation University (TAU):</b> <a href="https://applitools.com/certificate/?id=4356f085">Playwright &amp; Agentic AI: Building Autonomous Test Frameworks</a> <i>(ID: <code>4356f085</code>)</i></li>
+  <li><b>Test Automation University (TAU):</b> <a href="https://applitools.com/certificate/?id=3506858a">Advanced Playwright</a> <i>(ID: <code>3506858a</code>)</i></li>
+  <li><b>Test Automation University (TAU):</b> <a href="https://applitools.com/certificate/?id=75d88376">Introduction to Playwright</a> <i>(ID: <code>75d88376</code>)</i></li>
+  <li><b>TestMu AI Certified Professional:</b> <a href="https://testmuai.com/certified/AIT-3858H7/">AI Testing Certification</a> <i>(ID: <code>AIT-3858H7</code>)</i></li>
+  <li><b>TestingBot:</b> <a href="https://testingbot.com /resources/courses/certificates/iYn6oExE4bNp">AI Test Automation Certification</a> <i>(ID: <code>iYn6oExE4bNp</code> — 95% exam)</i></li>
+  <li><b>TestingBot:</b> <a href="https://testingbot.com /resources/courses/certificates/imKqnbKaujTg">Playwright Certification: Zero to CI</a> <i>(ID: <code>imKqnbKaujTg</code> — 95% exam)</i></li>
+  <li><b>TestingBot:</b> <a href="https://testingbot.com /resources/courses/certificates/iyjptGSJVKdf">Accessibility Testing Certification: WCAG 2.2</a> <i>(ID: <code>iyjptGSJVKdf</code> — 100% exam)</i></li>
+</ul>
 
-#### 🔍 Manual QA, Python & AI Fundamentals
-* **VK Education:** [*Manual Testing with VK Testers*](./vk-manual-testing.pdf) *(16 lessons, ID: `641-573070`)*
-* **Stepik (Artsiom Rusau):** [*Testing from Scratch: Theory + Practice (With Honors / С отличием)*](https://stepik.org) *(ID: `3232193`)*
-* **VK Education:** [*Python Basics*](./vk-python-basics.pdf) *(Functions, Classes, Built-in Modules)*
-* **VK Education:** [*Fundamentals of Artificial Intelligence*](./vk-ai-fundamentals.pdf) *(10 lessons, ID: `601-573070`)*
+<h4>🔍 Manual QA, Python &amp; AI Fundamentals</h4>
+<ul>
+  <li><b>VK Education:</b> <a href="./vk-manual-testing.pdf">Manual Testing with VK Testers</a> <i>(16 lessons, ID: <code>641-573070</code>)</i></li>
+  <li><b>Stepik (Artsiom Rusau):</b> <a href="https://stepik.org /cert/3232193">Testing from Scratch: Theory + Practice (With Honors / С отличием)</a> <i>(ID: <code>3232193</code>)</i></li>
+  <li><b>VK Education:</b> <a href="./vk-python-basics.pdf">Python Basics</a> <i>(Functions, Classes, Built-in Modules)</i></li>
+  <li><b>VK Education:</b> <a href="./vk-ai-fundamentals.pdf">Fundamentals of Artificial Intelligence</a> <i>(10 lessons, ID: <code>601-573070</code>)</i></li>
+</ul>
 
----
+<hr />
 
-### 🚀 Featured QA Projects
+<h3>🚀 Featured QA Projects</h3>
+<ul>
+  <li><b><a href="https://github.com /MolokovR/python-playwright-qa-portfolio">Python Playwright QA &amp; AI Portfolio</a></b> <i>(in active development)</i> — Full-stack QA automation framework built with <b>Python, Pytest, and Playwright</b> covering UI (POM), REST API (<code>reqres.in</code>), WCAG 2.2 Accessibility, Allure reporting, and GitHub Actions CI/CD.</li>
+  <li><b><a href="https://github.com /MolokovR/testmu-ai-testing-certification">TestMu AI Testing Certification</a></b> — Practical test automation suite created for AI Testing certification.</li>
+</ul>
 
-* **[Python Playwright QA & AI Portfolio](https://github.com)** *(in active development)* — Full-stack QA automation framework built with **Python, Pytest, and Playwright** covering UI (POM), REST API (`reqres.in`), WCAG 2.2 Accessibility, Allure reporting, and GitHub Actions CI/CD.
-* **[TestMu AI Testing Certification](https://github.com)** — Practical test automation suite created for AI Testing certification.
+<hr />
 
----
-
-### 📫 Connect with me
-
-Open to **Manual QA**, **QA Automation (Python)**, and **AI QA** roles:
-
-* **Telegram:** [@Molokov_R](https://t.me)
+<h3>📫 Connect with me</h3>
+<p>Open to <b>Manual QA</b>, <b>QA Automation (Python)</b>, and <b>AI QA</b> roles:</p>
+<ul>
+  <li><b>Telegram:</b> <a href="https://t.me /Molokov_R">@Molokov_R</a></li>
+</ul>
