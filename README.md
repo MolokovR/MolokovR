@@ -30,18 +30,20 @@ I am a **QA & Test Automation Engineer** combining solid **Manual Testing** fund
 ### 🏆 Certifications & Training (Backed by Hands-On Practice)
 
 #### 🤖 AI QA & Test Automation
-* **Test Automation University (TAU):** *Playwright & Agentic AI: Building Autonomous Test Frameworks* *(ID: `4356f085`)*
-* **Test Automation University (TAU):** *Advanced Playwright* *(ID: `3506858a`)* & *Introduction to Playwright* *(ID: `75d88376`)*
-* **TestMu AI Certified Professional:** *AI Testing Certification* *(ID: `AIT-3858H7`)*
-* **TestingBot:** *AI Test Automation Certification* *(ID: `1Yn6oExE4bNp`)*
-* **TestingBot:** *Playwright Certification (Zero to CI)* & *Accessibility Testing (WCAG 2.2)*
+* **Test Automation University (TAU):** [*Playwright & Agentic AI: Building Autonomous Test Frameworks*](https://applitools.com) *(ID: `4356f085`)*
+* **Test Automation University (TAU):** [*Advanced Playwright*](https://applitools.com) *(ID: `3506858a`)*
+* **Test Automation University (TAU):** [*Introduction to Playwright*](https://applitools.com) *(ID: `75d88376`)*
+* **TestMu AI Certified Professional:** [*AI Testing Certification*](https://www.testmuai.com/certified/AIT-3858H7/) *(ID: `AIT-3858H7`)*
+* **TestingBot:** [*AI Test Automation Certification*](https://testingbot.com/resources/courses/certificates/iYn6oExE4bNp) *(ID: `iYn6oExE4bNp` — 95% exam)*
+* **TestingBot:** [*Playwright Certification: Zero to CI*](https://testingbot.com/resources/courses/certificates/imKqnbKaujTg) *(ID: `imKqnbKaujTg` — 95% exam)*
+* **TestingBot:** [*Accessibility Testing Certification: WCAG 2.2*](https://testingbot.com/resources/courses/certificates/iyjptGSJVKdf) *(ID: `iyjptGSJVKdf` — 100% exam)*
 
 #### 🔍 Manual QA, Python & AI Fundamentals
 * **VK Education:** *Manual Testing with VK Testers* *(16 lessons, ID: `641-573070`)*
+* **Stepik (Artsiom Rusau):** [*Testing from Scratch: Theory + Practice (With Honors / С отличием)*](https://stepik.org/cert/3232193) *(ID: `3232193`)*
 * **VK Education:** *Python Basics* *(Functions, Classes, Built-in Modules)*
 * **VK Education:** *Fundamentals of Artificial Intelligence* *(10 lessons, ID: `601-573070`)*
 
----
 
 ### 🚀 Featured QA Projects
 
