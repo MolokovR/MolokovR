@@ -1,50 +1,50 @@
-# Hi there, I'm Roman! 👋
+# Hi there, I'm Roman Molokov! 👋
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Role-QA%20%26%20Automation-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Open%20for%20Freelance-success?style=for-the-badge"/>
-</p>
+![Role](https://shields.io)
+![Stack](https://shields.io)
+![Status](https://shields.io)
 
-I am a self-taught **Junior QA Engineer & Python Automation Developer**. I focus on web automation, data scraping, API testing, and software quality. I love turning manual routines into clean, efficient scripts.
+I am a **QA Engineer** specializing in **Manual Testing**, **Test Automation (Python + Playwright + Pytest)**, and **AI-Assisted Quality Assurance**. I focus on building reliable, maintainable end-to-end, API, and accessibility test suites that ensure product stability.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🛠 QA & Automation Tech Stack
 
-#### **QA & Software Testing 🔍**
-* **Manual Testing:** Writing bug reports, test cases, and checklists. Understanding SDLC/STLC phases.
-* **API Testing:** Testing endpoints and verifying data payloads using **REST API** concepts.
-* **Databases:** Writing basic queries, filtering, and data validation using **SQL**.
-* **UI Automation:** Learning web automation, handling page elements, and hunting for software bugs.
+#### 🔍 Manual & Exploratory QA
+* **Test Design & Documentation:** Test cases, checklists, bug reports, requirements analysis, SDLC/STLC.
+* **Web & Cross-Browser Testing:** Functional, regression, exploratory, and **WCAG 2.2 Accessibility** auditing.
+* **API & Databases:** REST API verification (status codes, payloads, JSON schemas) and **SQL** queries for data validation.
 
-#### **Python Automation & Data Processing 🐍**
-* **Scraping & Parsing:** BeautifulSoup4, Requests, asynchronous networking with `aiohttp`.
-* **Data Formatting:** Parsing raw text/web data into clean **Excel (Pandas), CSV, and JSON** reports.
-* **Telegram Bot API:** Building asynchronous backend systems using `aiogram v3`.
+#### 🤖 Test Automation (Python & Playwright)
+* **UI End-to-End Automation:** **Playwright (Python)** & **Pytest** — role-based locators, web-first assertions, custom fixtures, Page Object Model (POM), cloud grid execution.
+* **API Automation:** Testing REST APIs using **Playwright APIRequestContext** and Python `requests` / `pytest`.
+* **Accessibility Automation:** Automated WCAG 2.2 compliance checks (`axe-core`).
+* **CI/CD & Reporting:** Git, GitHub Actions, Allure reporting *(also experienced with TypeScript Playwright setups)*.
 
-#### **Web Basics & CMS 💻**
-* **Frontend:** Basic HTML5, CSS3, and JavaScript troubleshooting.
-* **CMS Support:** Simple bug fixing, element styling, and tweaks on **WordPress & Tilda**.
-
----
-
-### 🚀 Featured Projects
-
-* **[Freelance Bot Hunter](https://github.com)** — An asynchronous real-time Telegram agent that scrapes, filters, and tracks jobs from major platforms using Python and regex boundaries. Fully deployed on Amvera.ru.
+#### 🧠 AI QA & Agentic Workflows
+* **AI-Assisted Test Engineering:** Generating structured test suites from test plans using **AI Agents & MCP**, auditing and refactoring AI-generated test code.
+* **AI Quality Evaluation:** Validating LLM outputs, edge cases, and prompt reliability.
 
 ---
 
-### 📬 Connect with me
+### 🏆 Certifications (Backed by Hands-On Practice)
 
-If you need a data scraping script, an automated Telegram helper, web testing, or SQL database support — feel free to drop me a message!
-
-* 💬 **Telegram:** [t.me/Molokov_R](https://t.me/Molokov_R)
+* **TestMu AI Certified Professional — AI Testing Certification** *(Credential ID: `AIT-3858H7`)*
+* **TestingBot AI Test Automation Certification** *(Credential ID: `1Yn6oExE4bNp`)*
+* **TestingBot Playwright Certification** (*Playwright: Zero to CI*)
+* **TestingBot Accessibility Testing Certification** (*WCAG 2.2 & axe-core*)
 
 ---
 
-### 🎯 My Current Focus & Goals
-* 🚀 **Deepening QA Automation:** Integrating Python scripts with Selenium and PyTest for web application testing.
-* 📊 **Advanced Data Management:** Mastering complex SQL queries, database indexing, and REST API performance testing.
-* 💡 **Open for Opportunities:** Ready to help with automation routines, data scraping, or junior-level QA tasks.
+### 🚀 Featured QA Projects
 
+* **[Python Playwright QA & AI Portfolio](https://github.com)** *(in active development)* — Full-stack QA automation framework built with **Python, Pytest, and Playwright** covering UI (POM), REST API (`reqres.in`), WCAG 2.2 Accessibility, and CI/CD pipelines.
+* **[TestMu AI Testing Certification](https://github.com)** — Practical test automation suite created for AI Testing certification.
+
+---
+
+### 📫 Connect with me
+
+Open to **Manual QA**, **QA Automation (Python)**, and **AI QA** positions:
+
+* **Telegram:** [@Molokov_R](https://t.me)
