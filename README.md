@@ -36,14 +36,13 @@
 </ul>
 
 <hr />
-
 <h3>🏆 Certifications &amp; Training (Backed by Hands-On Practice)</h3>
 
 <h4>🤖 AI QA &amp; Test Automation</h4>
 <ul>
-  <li><b>Test Automation University (TAU):</b> <a href="https://applitools.com/certificate/?id=4356f085">Playwright &amp; Agentic AI: Building Autonomous Test Frameworks</a> <i>(ID: <code>4356f085</code>)</i></li>
-  <li><b>Test Automation University (TAU):</b> <a href="https://applitools.com/certificate/?id=3506858a">Advanced Playwright</a> <i>(ID: <code>3506858a</code>)</i></li>
-  <li><b>Test Automation University (TAU):</b> <a href="https://applitools.com/certificate/?id=75d88376">Introduction to Playwright</a> <i>(ID: <code>75d88376</code>)</i></li>
+  <li><b>Test Automation University (TAU):</b> <a href="./certificates/tau-playwright-agentic-ai.pdf.pdf">Playwright &amp; Agentic AI: Building Autonomous Test Frameworks</a> <i>(ID: <code>4356f085</code>)</i></li>
+  <li><b>Test Automation University (TAU):</b> <a href="./certificates/tau-advanced-playwright.pdf.pdf">Advanced Playwright</a> <i>(ID: <code>3506858a</code>)</i></li>
+  <li><b>Test Automation University (TAU):</b> <a href="./certificates/tau-intro-playwright.pdf.pdf">Introduction to Playwright</a> <i>(ID: <code>75d88376</code>)</i></li>
   <li><b>TestMu AI Certified Professional:</b> <a href="https://testmuai.com/certified/AIT-3858H7/">AI Testing Certification</a> <i>(ID: <code>AIT-3858H7</code>)</i></li>
   <li><b>TestingBot:</b> <a href="https://testingbot.com/resources/courses/certificates/iYn6oExE4bNp">AI Test Automation Certification</a> <i>(ID: <code>iYn6oExE4bNp</code> — 95% exam)</i></li>
   <li><b>TestingBot:</b> <a href="https://testingbot.com/resources/courses/certificates/imKqnbKaujTg">Playwright Certification: Zero to CI</a> <i>(ID: <code>imKqnbKaujTg</code> — 95% exam)</i></li>
@@ -52,10 +51,10 @@
 
 <h4>🔍 Manual QA, Python &amp; AI Fundamentals</h4>
 <ul>
-  <li><b>VK Education:</b> <a href="./vk-manual-testing.pdf">Manual Testing with VK Testers</a> <i>(16 lessons, ID: <code>641-573070</code>)</i></li>
+  <li><b>VK Education:</b> <a href="./certificates/vk-manual-testing.pdf.pdf">Manual Testing with VK Testers</a> <i>(16 lessons, ID: <code>641-573070</code>)</i></li>
   <li><b>Stepik (Artsiom Rusau):</b> <a href="https://stepik.org/cert/3232193">Testing from Scratch: Theory + Practice (With Honors / С отличием)</a> <i>(ID: <code>3232193</code>)</i></li>
-  <li><b>VK Education:</b> <a href="./vk-python-basics.pdf">Python Basics</a> <i>(Functions, Classes, Built-in Modules)</i></li>
-  <li><b>VK Education:</b> <a href="./vk-ai-fundamentals.pdf">Fundamentals of Artificial Intelligence</a> <i>(10 lessons, ID: <code>601-573070</code>)</i></li>
+  <li><b>VK Education:</b> <a href="./certificates/vk-python-basics.pdf.pdf">Python Basics</a> <i>(Functions, Classes, Built-in Modules)</i></li>
+  <li><b>VK Education:</b> <a href="./certificates/vk-ai-fundamentals.pdf.pdf">Fundamentals of Artificial Intelligence</a> <i>(10 lessons, ID: <code>601-573070</code>)</i></li>
 </ul>
 
 <hr />
