@@ -61,7 +61,8 @@
 
 <h3>🚀 Featured QA Projects</h3>
 <ul>
-  <li><b><a href="https://github.com/MolokovR/python-playwright-qa-portfolio">Python Playwright QA &amp; AI Portfolio</a></b> <i>(in active development)</i> — Full-stack QA automation framework built with <b>Python, Pytest, and Playwright</b> covering UI (POM), REST API (<code>reqres.in</code>), WCAG 2.2 Accessibility, Allure reporting, and GitHub Actions CI/CD.</li>
+  <li><b><a href="https://github.com/MolokovR/python-playwright-qa-framework">Full-Stack Python + Playwright QA Automation Framework</a></b> — End-to-End UI (Page Object Model), REST API CRUD, WCAG 2.2 Accessibility (<code>axe-core</code>), AI Guardrails testing, Allure reporting, and active GitHub Actions CI/CD pipeline.</li>
+  <li><b><a href="https://github.com/MolokovR/qa-manual-artifacts">QA Manual Testing, API &amp; SQL Portfolio Artifacts</a></b> — ISTQB v4.0 One-Page Test Plan, Risk-based Smoke &amp; Regression checklists, Test Design cases (EP, BVA, Decision Table), detailed Bug Reports with DevTools &amp; <code>axe-core</code> logs, Postman REST API suite, and SQL validation queries.</li>
   <li><b><a href="https://github.com/MolokovR/testmu-ai-testing-certification">TestMu AI Testing Certification</a></b> — Practical test automation suite created for AI Testing certification.</li>
 </ul>
 
